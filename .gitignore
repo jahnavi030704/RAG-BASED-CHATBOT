@@ -1,0 +1,16 @@
+
+# Python virtual environment
+venv/
+
+# API keys and secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# ChromaDB files
+data/chroma_db/
+
+# Generated embeddings (can be regenerated)
+data/embeddings.npy
